@@ -4,7 +4,7 @@
 <meta name="description" content="NexusShop — thoughtful finds for everyday living."><title>NexusShop — Good things, thoughtfully found</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="styles.css"></head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><script>try{const t=localStorage.getItem("nexusshop-theme");const p=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(t==="dark"||(!t&&p))document.documentElement.dataset.theme="dark";}catch(e){}</script><link rel="stylesheet" href="styles.css"></head>
 <body>
 <div class="announcement"><span>THE NEXUS EDIT</span><p>A little something extra — <strong>15% off your first order</strong></p><a href="#shop">Explore the edit ↗</a></div>
 <header class="site-header"><div class="header-inner wrap">
@@ -12,7 +12,7 @@
 <a class="wordmark" href="#top"><span class="mark">n.</span><span>NEXUS<span class="wordmark-light">SHOP</span></span></a>
 <nav class="desktop-nav"><a href="#shop">Shop all</a><a href="#categories">Categories</a><a href="#story">Our philosophy</a><a href="#journal">The journal</a></nav>
 <div class="header-actions"><label class="search-box" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i><input id="searchInput" type="search" placeholder="Search the collection"></label>
-<button class="icon-button" id="themeToggle" aria-label="Switch theme" title="Switch theme"><i class="fa-regular fa-moon"></i></button>
+<button class="icon-button" id="themeToggle" aria-label="Switch to dark theme" title="Switch theme"><i class="fa-regular fa-moon"></i></button>
 <button class="icon-button" id="wishlistTop" aria-label="View wishlist"><i class="fa-regular fa-heart"></i><span class="action-count" id="wishlistCount">0</span></button>
 <button class="icon-button" id="cartButton" aria-label="Open shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="action-count" id="cartCount">0</span></button></div></div>
 <nav class="mobile-nav" id="mobileNav"><a href="#shop">Shop all</a><a href="#categories">Categories</a><a href="#story">Our philosophy</a><a href="#journal">The journal</a></nav></header>

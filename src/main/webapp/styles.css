@@ -17,3 +17,34 @@ html[data-theme="dark"]{color-scheme:dark;--paper:#151a16;--surface:#1d241e;--in
 @media(max-width:760px){.wrap{width:calc(100% - 34px)}.announcement{font-size:9px;gap:7px;flex-wrap:wrap}.announcement>span{display:none}.header-inner{height:68px;gap:10px}.menu-toggle{display:grid;order:0;width:32px}.wordmark{order:1;margin-right:auto;font-size:11px;gap:7px}.mark{width:30px;height:30px}.desktop-nav{display:none}.header-actions{order:2;gap:2px}.search-box{width:35px;height:36px;justify-content:center;border:0}.search-box input{display:none}.search-box i{font-size:14px}.header-actions .icon-button{width:34px;height:36px}.mobile-nav{position:absolute;top:68px;left:0;right:0;padding:8px 20px 17px;background:#f5f3ed;border-bottom:1px solid var(--line);box-shadow:0 15px 25px #0000000b}.mobile-nav.open{display:grid}.mobile-nav a{padding:10px 0;border-bottom:1px solid var(--line);font-size:11px;font-weight:700;color:var(--ink)}.mobile-nav a:last-child{border:0}.hero{padding-top:25px;padding-bottom:33px;grid-template-columns:1fr;gap:22px}.hero-copy{padding:14px 2% 0}.hero h1{font-size:clamp(48px,12vw,68px);margin:17px 0 14px;letter-spacing:-2px}.hero-copy>p{font-size:12px;max-width:430px}.hero-footnote{margin-top:27px}.hero-visual{height:340px;margin-left:4%}.hero-stamp{width:88px;height:88px;left:-20px;top:20px}.hero-stamp strong{font-size:16px}.hero-side-note{display:none}.trust-strip{grid-template-columns:repeat(2,1fr);gap:17px 0;padding:20px 0}.trust-strip>div{justify-content:flex-start;padding-left:8px;border:0}.trust-strip i{font-size:15px}.trust-strip strong{font-size:9px}.trust-strip small{font-size:8px}.section{padding-top:68px;padding-bottom:60px}.section-heading{align-items:flex-start}.section-heading h2{font-size:34px}.section-heading>.text-link{font-size:9px;margin-top:20px}.category-grid{grid-template-columns:repeat(2,1fr);gap:9px}.category-tile{height:220px}.category-label{font-size:17px;left:13px;right:13px}.category-number{left:13px}.shop-section{padding:65px 0 55px}.shop-heading{align-items:end}.shop-heading .section-intro{max-width:230px}.collection-count{font-size:8px;white-space:nowrap}.shop-controls{align-items:flex-start;flex-direction:column}.filter-list{gap:3px}.filter-chip{padding:7px 10px;font-size:8px}.sort-control{align-self:flex-end}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:21px 10px}.product-photo{aspect-ratio:4/4.9}.quick-add{opacity:1;transform:none;height:34px;font-size:8px}.product-meta{padding-top:10px}.product-name{font-size:10px}.product-price strong{font-size:12px}.shop-bottom{font-size:7px}.story-section{grid-template-columns:1fr;gap:32px;padding-top:70px;padding-bottom:70px}.story-image{height:340px;margin-right:5%}.story-copy{padding:0 3%}.story-copy h2{font-size:45px}.feature-inner{display:block;padding-top:55px;padding-bottom:55px}.feature-band h2{font-size:39px}.feature-right{margin-top:23px}.feature-mark{right:0;top:40px;font-size:220px}.reviews-section{padding-top:65px;padding-bottom:65px}.review-grid{grid-template-columns:1fr;gap:9px}.review-card{min-height:0;padding:20px}.review-card blockquote{font-size:15px;margin:10px 0 15px}.newsletter-section{padding:48px 0}.newsletter-inner{display:block}.newsletter-inner h2{font-size:37px}.newsletter-form{margin-top:27px}.footer-main{grid-template-columns:1fr 1fr;gap:28px 20px}.footer-brand{grid-column:1/-1}.footer-note{display:none}.footer-bottom{gap:10px;font-size:6px}.cart-drawer{padding:22px}.toast{width:max-content;max-width:calc(100% - 30px);text-align:center}}
 @media(max-width:390px){.wordmark{font-size:10px}.header-actions .icon-button{width:30px}.header-actions{gap:0}.hero-actions{gap:14px}.button{padding:0 14px;gap:10px}.category-tile{height:185px}.category-label{font-size:15px}.section-heading h2{font-size:30px}.collection-count{display:none}.footer-bottom{flex-direction:column}}
 @media(hover:none){.quick-add{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Dark theme refinements: keep every surface and control legible. */
+html[data-theme="dark"] .announcement{background:#0e130f;color:#e9ece3}
+html[data-theme="dark"] .hero-caption{color:#fff}
+html[data-theme="dark"] .hero-footnote .avatar-stack i{border-color:#151a16}
+html[data-theme="dark"] .hero-side-note,html[data-theme="dark"] .collection-count,html[data-theme="dark"] .shop-bottom{color:#9ca696}
+html[data-theme="dark"] .category-tile:after{background:linear-gradient(180deg,#090d090d 25%,#090d09bd)}
+html[data-theme="dark"] .category-number{color:#f1f1e7}
+html[data-theme="dark"] .product-badge{background:#e4dfd2;color:#252b24}
+html[data-theme="dark"] .product-badge.sale{background:#b66c4e;color:#fff}
+html[data-theme="dark"] .wish-button{background:#1b241d;color:#e7e9df}
+html[data-theme="dark"] .wish-button.active{color:#ef9b87}
+html[data-theme="dark"] .quick-add{background:#202a22;color:#f4f1e8}
+html[data-theme="dark"] .quick-add:hover{background:#e6d4ba;color:#202a22}
+html[data-theme="dark"] .review-card blockquote{color:#e3e5da}
+html[data-theme="dark"] .review-person small{color:#a5ad9f}
+html[data-theme="dark"] .footer-column a:hover{color:#f2d4b5}
+html[data-theme="dark"] .mobile-nav{box-shadow:0 15px 25px #0005}
+html[data-theme="dark"] .filter-chip.active,html[data-theme="dark"] .filter-chip:hover{color:#f5f2e9}
+html[data-theme="dark"] .empty-state{border-color:#4b574a;color:#b4bcae}
+html[data-theme="dark"] .cart-line{border-color:#394239}
+html[data-theme="dark"] .cart-line img{background:#2a332b}
+html[data-theme="dark"] .quantity-control button{border-color:#4a5548}
+html[data-theme="dark"] .remove-item{color:#e0a28b}
+html[data-theme="dark"] .drawer-footer{border-color:#394239}
+html[data-theme="dark"] .toast{background:#e7d5ba;color:#202a22}
+html[data-theme="dark"] .button-outline{border-color:#657060;color:#f0eee5}
+html[data-theme="dark"] .button-outline:hover{border-color:#d09270;color:#d09270}
+html[data-theme="dark"] .email-field input::placeholder{color:#929d90}
+html[data-theme="dark"] .newsletter-form small{color:#aeb8aa}
+@media(prefers-reduced-motion:no-preference){body,.site-header,.shop-section,.review-card,.newsletter-section,.cart-drawer,.mobile-nav{transition:background-color .25s ease,color .25s ease,border-color .25s ease}}
