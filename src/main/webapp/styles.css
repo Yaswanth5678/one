@@ -48,3 +48,15 @@ html[data-theme="dark"] .button-outline:hover{border-color:#d09270;color:#d09270
 html[data-theme="dark"] .email-field input::placeholder{color:#929d90}
 html[data-theme="dark"] .newsletter-form small{color:#aeb8aa}
 @media(prefers-reduced-motion:no-preference){body,.site-header,.shop-section,.review-card,.newsletter-section,.cart-drawer,.mobile-nav{transition:background-color .25s ease,color .25s ease,border-color .25s ease}}
+
+
+/* Accessible sliding theme switch */
+.theme-switch{display:inline-flex;align-items:center;gap:8px;padding:7px 9px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer;white-space:nowrap;transition:background .2s,border-color .2s}
+.theme-switch .switch-track{position:relative;width:34px;height:19px;border-radius:999px;background:#a7aa9f;transition:background .2s}
+.theme-switch .switch-thumb{position:absolute;top:2px;left:2px;width:15px;height:15px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0003;transition:transform .2s}
+.theme-switch.is-dark .switch-track{background:var(--accent)}
+.theme-switch.is-dark .switch-thumb{transform:translateX(15px)}
+.theme-switch .switch-label{font-size:9px;font-weight:700;letter-spacing:.04em}
+.theme-switch:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+html[data-theme="dark"] .theme-switch{background:#202820;border-color:#485447;color:#f1f2e9}
+@media(max-width:760px){.theme-switch{gap:5px;padding:6px 7px}.theme-switch .switch-label{font-size:8px}}
