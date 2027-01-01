@@ -6,7 +6,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><script>try{const t=localStorage.getItem("nexusshop-theme");const p=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(t==="dark"||(!t&&p))document.documentElement.dataset.theme="dark";}catch(e){}</script><link rel="stylesheet" href="styles.css"></head>
 <body>
-<div class="announcement"><span>THE NEXUS EDIT</span><p>A little something extra — <strong>15% off your first order</strong></p><a href="#shop">Explore the edit ↗</a></div>
+<div class="announcement"><span>WELCOME OFFER</span><p>Make your first order special — <strong>50% OFF YOUR FIRST ORDER</strong></p><a href="#shop">Shop now ↗</a></div>
 <header class="site-header"><div class="header-inner wrap">
 <button class="icon-button menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
 <a class="wordmark" href="#top"><span class="mark">n.</span><span>NEXUS<span class="wordmark-light">SHOP</span></span></a>
