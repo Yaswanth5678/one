@@ -12,7 +12,7 @@
 <a class="wordmark" href="#top"><span class="mark">n.</span><span>NEXUS<span class="wordmark-light">SHOP</span></span></a>
 <nav class="desktop-nav"><a href="#shop">Shop all</a><a href="#categories">Categories</a><a href="#story">Our philosophy</a><a href="#journal">The journal</a></nav>
 <div class="header-actions"><label class="search-box" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i><input id="searchInput" type="search" placeholder="Search the collection"></label>
-<button class="icon-button" id="themeToggle" aria-label="Switch to dark theme" title="Switch theme"><i class="fa-regular fa-moon"></i></button>
+<button class="theme-switch" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark theme" title="Switch theme"><span class="switch-track"><span class="switch-thumb"></span></span><span class="switch-label">Dark</span></button>
 <button class="icon-button" id="wishlistTop" aria-label="View wishlist"><i class="fa-regular fa-heart"></i><span class="action-count" id="wishlistCount">0</span></button>
 <button class="icon-button" id="cartButton" aria-label="Open shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="action-count" id="cartCount">0</span></button></div></div>
 <nav class="mobile-nav" id="mobileNav"><a href="#shop">Shop all</a><a href="#categories">Categories</a><a href="#story">Our philosophy</a><a href="#journal">The journal</a></nav></header>
